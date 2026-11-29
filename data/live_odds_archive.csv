@@ -64111,3 +64111,181 @@ cbe45bafcc2615fc1d96cbc12840377a,2026-11-22T17:04:14Z,2026-11-22T18:00:00Z,Phila
 5b612899d6dcdf998107f2c6c6e49a58,2026-11-24T00:44:37Z,2026-11-26T01:00:00Z,Los Angeles Rams,Green Bay Packers,LA,GB,bovada,spreads,Los Angeles Rams,-112.0,-2.5
 5b612899d6dcdf998107f2c6c6e49a58,2026-11-24T00:44:37Z,2026-11-26T01:00:00Z,Los Angeles Rams,Green Bay Packers,LA,GB,bovada,totals,Over,-110.0,44.0
 5b612899d6dcdf998107f2c6c6e49a58,2026-11-24T00:44:37Z,2026-11-26T01:00:00Z,Los Angeles Rams,Green Bay Packers,LA,GB,bovada,totals,Under,-110.0,44.0
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Detroit Lions,124.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Chicago Bears,-118.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Detroit Lions,-102.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Chicago Bears,-120.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Over,-110.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Under,-110.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Over,-108.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Under,-113.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Chicago Bears,-125.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Detroit Lions,105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Chicago Bears,-121.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Detroit Lions,110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Over,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-19T21:24:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Under,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Chicago Bears,-149.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Over,-104.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Chicago Bears,-120.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Over,-110.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Under,-110.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Over,-108.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Under,-113.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Over,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-20T21:01:08Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Under,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Chicago Bears,-149.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Chicago Bears,-120.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Over,-108.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Under,-113.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Over,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-21T20:02:02Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Under,-107.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Detroit Lions,125.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Detroit Lions,126.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Chicago Bears,-120.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Detroit Lions,100.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Chicago Bears,-110.0,-3.0
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Detroit Lions,-110.0,3.0
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Over,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Under,-110.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Over,-108.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-22T17:04:14Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Under,-113.0,54.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Chicago Bears,-146.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,h2h,Detroit Lions,124.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Chicago Bears,-114.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,spreads,Detroit Lions,-106.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Over,-104.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,draftkings,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Chicago Bears,-146.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,h2h,Detroit Lions,124.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Over,-105.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,fanduel,totals,Under,-115.0,55.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,h2h,Chicago Bears,-145.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,spreads,Chicago Bears,-112.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,totals,Over,-110.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betmgm,totals,Under,-108.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,h2h,Chicago Bears,-144.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,h2h,Detroit Lions,117.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Chicago Bears,-110.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,spreads,Detroit Lions,-110.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Over,-110.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,mybookieag,totals,Under,-110.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Chicago Bears,-148.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Chicago Bears,-114.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,spreads,Detroit Lions,-107.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Over,-113.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betrivers,totals,Under,-108.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,h2h,Chicago Bears,-134.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,h2h,Detroit Lions,114.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Chicago Bears,-120.0,-2.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,spreads,Detroit Lions,100.0,2.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Over,-115.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betus,totals,Under,-105.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,h2h,Chicago Bears,-134.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,h2h,Detroit Lions,114.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Chicago Bears,-115.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,spreads,Detroit Lions,-105.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Over,-115.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,betonlineag,totals,Under,-105.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,h2h,Chicago Bears,-134.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,h2h,Detroit Lions,114.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Chicago Bears,-109.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,spreads,Detroit Lions,-101.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Over,-113.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,lowvig,totals,Under,-102.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,h2h,Chicago Bears,-140.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,h2h,Detroit Lions,120.0,
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,spreads,Chicago Bears,-112.0,-2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,spreads,Detroit Lions,-108.0,2.5
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,totals,Over,-115.0,55.0
+9b825e6518156008da499be041975fdd,2026-11-24T00:44:37Z,2026-11-26T18:00:00Z,Detroit Lions,Chicago Bears,DET,CHI,bovada,totals,Under,-105.0,55.0
