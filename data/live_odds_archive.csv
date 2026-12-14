@@ -74911,3 +74911,165 @@ c186c605febd6370b292469c9151cfb3,2026-12-06T21:13:53Z,2026-12-06T21:25:00Z,Minne
 0db4646c964ecdff19957373fe707546,2026-12-06T21:13:53Z,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,SEA,DAL,bovada,spreads,Seattle Seahawks,-103.0,-7.0
 0db4646c964ecdff19957373fe707546,2026-12-06T21:13:53Z,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,SEA,DAL,bovada,totals,Over,-112.0,51.5
 0db4646c964ecdff19957373fe707546,2026-12-06T21:13:53Z,2026-12-08T01:15:00Z,Seattle Seahawks,Dallas Cowboys,SEA,DAL,bovada,totals,Under,-108.0,51.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,Minnesota Vikings,-284.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,New England Patriots,232.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,Minnesota Vikings,-110.0,-6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,New England Patriots,-110.0,6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Over,-102.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Under,-117.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,New England Patriots,-110.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Over,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Under,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,New England Patriots,225.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,Minnesota Vikings,-110.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,New England Patriots,-110.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,Minnesota Vikings,-115.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,New England Patriots,-105.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,New England Patriots,100.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Over,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Under,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,New England Patriots,215.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,Minnesota Vikings,-108.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,New England Patriots,-113.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Over,-112.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T08:17:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Under,-109.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,Minnesota Vikings,-281.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,New England Patriots,230.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,Minnesota Vikings,-110.0,-6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,New England Patriots,-109.0,6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Over,-117.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Under,-103.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,New England Patriots,-110.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Over,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Under,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,New England Patriots,225.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,Minnesota Vikings,-110.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,New England Patriots,-110.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,Minnesota Vikings,-115.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,New England Patriots,-105.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,Minnesota Vikings,-110.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,New England Patriots,100.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Over,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Under,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,New England Patriots,215.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,Minnesota Vikings,-108.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,New England Patriots,-113.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Over,-112.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-04T21:28:04Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Under,-109.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,Minnesota Vikings,-271.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,New England Patriots,222.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,Minnesota Vikings,-110.0,-6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,New England Patriots,-109.0,6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Over,-102.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Under,-118.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,New England Patriots,-110.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Over,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Under,-110.0,38.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,New England Patriots,225.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,Minnesota Vikings,-110.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,New England Patriots,-110.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,Minnesota Vikings,-115.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,New England Patriots,-105.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,Minnesota Vikings,-110.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,New England Patriots,100.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Over,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Under,-107.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,New England Patriots,215.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,Minnesota Vikings,-108.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,New England Patriots,-113.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Over,-112.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-05T21:16:01Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Under,-109.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,Minnesota Vikings,-271.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,New England Patriots,222.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,Minnesota Vikings,-110.0,-6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,New England Patriots,-109.0,6.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Over,-118.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Under,-102.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,New England Patriots,225.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,Minnesota Vikings,-110.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,New England Patriots,-110.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Over,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Under,-110.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,Minnesota Vikings,-275.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,New England Patriots,215.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,Minnesota Vikings,-108.0,-6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,New England Patriots,-113.0,6.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Over,-112.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-06T17:48:41Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Under,-109.0,38.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,Minnesota Vikings,-246.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,h2h,New England Patriots,203.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,Minnesota Vikings,-105.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,spreads,New England Patriots,-114.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Over,-111.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,draftkings,totals,Under,-108.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,h2h,Minnesota Vikings,-235.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,h2h,New England Patriots,200.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,Minnesota Vikings,-110.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,spreads,New England Patriots,-110.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Over,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betus,totals,Under,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,Minnesota Vikings,-240.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,h2h,New England Patriots,198.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,Minnesota Vikings,-106.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,spreads,New England Patriots,-114.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Over,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,fanduel,totals,Under,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,h2h,Minnesota Vikings,-235.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,h2h,New England Patriots,195.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,spreads,New England Patriots,-110.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Over,-112.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betonlineag,totals,Under,-108.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,h2h,Minnesota Vikings,-235.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,h2h,New England Patriots,195.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,Minnesota Vikings,-105.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,spreads,New England Patriots,-105.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Over,-109.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,lowvig,totals,Under,-105.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,Minnesota Vikings,-235.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,h2h,New England Patriots,185.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,Minnesota Vikings,-109.0,-5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,spreads,New England Patriots,-112.0,5.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Over,-112.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betrivers,totals,Under,-109.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,h2h,Minnesota Vikings,-235.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,h2h,New England Patriots,195.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,spreads,New England Patriots,-108.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,totals,Over,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,betmgm,totals,Under,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,h2h,Minnesota Vikings,-245.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,h2h,New England Patriots,205.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,spreads,Minnesota Vikings,-108.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,spreads,New England Patriots,-112.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,totals,Over,-108.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,bovada,totals,Under,-112.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,h2h,Minnesota Vikings,-240.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,h2h,New England Patriots,191.0,
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,spreads,Minnesota Vikings,-110.0,-5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,spreads,New England Patriots,-110.0,5.0
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,totals,Over,-110.0,39.5
+01548e41e7ba5318bb25c9bc2a32f73d,2026-12-08T02:55:30Z,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,NE,MIN,mybookieag,totals,Under,-110.0,39.5
