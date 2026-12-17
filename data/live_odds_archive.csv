@@ -78765,3 +78765,379 @@ f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T05:11:09Z,2026-12-13T21:25:00Z,Seatt
 f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T05:11:09Z,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,SEA,NYG,bovada,spreads,Seattle Seahawks,-112.0,-9.0
 f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T05:11:09Z,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,SEA,NYG,bovada,totals,Over,-115.0,39.5
 f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T05:11:09Z,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,SEA,NYG,bovada,totals,Under,-105.0,39.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-151.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-104.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-109.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-156.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,132.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-116.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-120.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,100.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-162.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,133.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T08:17:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-152.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-104.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-109.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-156.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,132.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,45.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,45.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,-105.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-162.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,133.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-04T21:28:04Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-152.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-104.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-109.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-156.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,132.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,45.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,45.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,-105.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,46.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-162.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,133.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-05T21:16:01Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-150.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,127.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-104.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-109.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-156.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,132.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-115.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-162.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,133.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-110.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-110.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-06T17:48:41Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-110.0,46.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-149.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,126.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-118.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-101.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-114.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-106.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-136.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,116.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-106.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-114.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,100.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-120.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-115.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-105.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-113.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,102.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-113.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-102.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-117.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-103.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-115.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-105.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-148.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-117.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-112.0,49.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-108.0,49.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Buffalo Bills,-112.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Over,-108.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Under,-110.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Over,-110.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Under,-110.0,49.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Green Bay Packers,118.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Buffalo Bills,-110.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-08T02:55:30Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,-110.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-114.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-115.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-105.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-148.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,126.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-114.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-106.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-104.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-116.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-109.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,-101.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-157.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-103.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-120.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-108.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-113.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Under,-108.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Over,-108.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Under,-112.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Buffalo Bills,-148.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Green Bay Packers,121.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-11T06:32:13Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Under,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-144.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-114.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-118.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-101.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-112.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-108.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-112.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-108.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-109.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,-101.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-109.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-105.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-112.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-108.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-152.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-117.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-112.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-109.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Buffalo Bills,-112.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Over,-108.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Under,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Under,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Buffalo Bills,-147.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Green Bay Packers,119.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Over,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-12T06:29:36Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Under,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-114.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-113.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-106.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-112.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-108.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-115.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-105.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-109.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,-101.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Buffalo Bills,-143.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Green Bay Packers,123.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-152.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-118.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-103.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-114.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-107.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Green Bay Packers,120.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Over,-105.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Under,-112.0,51.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Buffalo Bills,-142.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Over,-115.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Under,-105.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Buffalo Bills,-147.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Green Bay Packers,119.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Over,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-13T05:11:09Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Under,-110.0,50.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Buffalo Bills,-150.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,h2h,Green Bay Packers,127.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Buffalo Bills,-117.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,spreads,Green Bay Packers,-102.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Over,-108.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,draftkings,totals,Under,-111.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Buffalo Bills,-144.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,h2h,Green Bay Packers,122.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Buffalo Bills,-116.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,spreads,Green Bay Packers,-104.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Over,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,fanduel,totals,Under,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Buffalo Bills,-150.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,h2h,Green Bay Packers,129.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Buffalo Bills,-120.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,spreads,Green Bay Packers,100.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Over,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betus,totals,Under,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Buffalo Bills,-148.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Buffalo Bills,-114.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,spreads,Green Bay Packers,103.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Over,-107.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,lowvig,totals,Under,-107.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Buffalo Bills,-148.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,h2h,Green Bay Packers,128.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Buffalo Bills,-115.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,spreads,Green Bay Packers,-105.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Over,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betonlineag,totals,Under,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Buffalo Bills,-152.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Buffalo Bills,-121.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,spreads,Green Bay Packers,-103.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Over,-109.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betrivers,totals,Under,-112.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Buffalo Bills,-145.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,h2h,Green Bay Packers,125.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Buffalo Bills,-118.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,spreads,Green Bay Packers,-102.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Over,-108.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,betmgm,totals,Under,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Buffalo Bills,-155.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,h2h,Green Bay Packers,132.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Buffalo Bills,105.0,-3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,spreads,Green Bay Packers,-125.0,3.0
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Over,-115.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,bovada,totals,Under,-105.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Buffalo Bills,-150.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,h2h,Green Bay Packers,127.0,
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Buffalo Bills,-120.0,-2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,100.0,2.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Over,-110.0,51.5
+c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Under,-110.0,51.5
