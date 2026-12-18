@@ -79141,3 +79141,375 @@ c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green
 c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,spreads,Green Bay Packers,100.0,2.5
 c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Over,-110.0,51.5
 c4877c048defcb80e0ab37c0688f37f6,2026-12-14T00:45:51Z,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,GB,BUF,mybookieag,totals,Under,-110.0,51.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-309.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,251.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-110.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-110.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-105.0,-7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-115.0,7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-110.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-110.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-105.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-115.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-105.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-107.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-107.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-110.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-110.0,42.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-305.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-109.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-05T21:16:01Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-112.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-309.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,251.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,7.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-110.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-110.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-330.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,265.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-120.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,100.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-105.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-115.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-305.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-109.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-06T17:48:41Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-112.0,42.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-268.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,220.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-117.0,40.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-102.0,40.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-280.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,235.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,235.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-115.0,40.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-105.0,40.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-280.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,230.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-102.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-107.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-107.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-280.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,230.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-113.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-107.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,230.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-109.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-112.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-285.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,230.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-108.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-108.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-108.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-112.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,226.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-08T02:55:30Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,41.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-306.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,249.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-109.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-105.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-115.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-310.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-108.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-109.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-101.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-102.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-113.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-105.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-115.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-275.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,215.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-114.0,-6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-107.0,6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-112.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-109.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-108.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-108.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-112.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-310.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-11T06:32:13Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-294.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-109.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-105.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-115.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-320.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,260.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-105.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-115.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-109.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-101.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-102.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-113.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-115.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-105.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-115.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-278.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,220.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-113.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-107.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-114.0,39.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-110.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-108.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-310.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,255.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-117.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-103.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-319.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,244.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-12T06:29:36Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,38.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-302.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,246.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-109.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-320.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,260.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-114.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-109.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-101.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-114.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-101.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-114.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-116.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-104.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-275.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,215.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-113.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-108.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-113.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-105.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-108.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-110.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-110.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,234.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-13T05:11:09Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-285.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,233.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-112.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-107.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-109.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,250.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-104.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-114.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-101.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-114.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-106.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-116.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-104.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-278.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,220.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-113.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-108.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-112.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-105.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-115.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-310.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,236.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-105.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-115.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T00:45:51Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,38.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,h2h,Pittsburgh Steelers,237.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,spreads,Pittsburgh Steelers,-111.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,draftkings,totals,Under,-109.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betus,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,h2h,Pittsburgh Steelers,245.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,fanduel,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,h2h,Pittsburgh Steelers,237.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Jacksonville Jaguars,-112.0,-6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,spreads,Pittsburgh Steelers,101.0,6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Over,-114.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,lowvig,totals,Under,-101.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Jacksonville Jaguars,-290.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,h2h,Pittsburgh Steelers,237.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Jacksonville Jaguars,-116.0,-6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,spreads,Pittsburgh Steelers,-104.0,6.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Over,-116.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betonlineag,totals,Under,-104.0,37.0
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Jacksonville Jaguars,-278.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,h2h,Pittsburgh Steelers,220.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Jacksonville Jaguars,-110.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Over,-113.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betrivers,totals,Under,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Jacksonville Jaguars,-295.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,h2h,Pittsburgh Steelers,240.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Jacksonville Jaguars,-108.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,spreads,Pittsburgh Steelers,-110.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Over,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,betmgm,totals,Under,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Jacksonville Jaguars,-285.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,h2h,Pittsburgh Steelers,235.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Jacksonville Jaguars,-105.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,spreads,Pittsburgh Steelers,-115.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Over,-108.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,bovada,totals,Under,-112.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Jacksonville Jaguars,-300.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,h2h,Pittsburgh Steelers,232.0,
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Jacksonville Jaguars,-105.0,-6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,spreads,Pittsburgh Steelers,-115.0,6.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Over,-110.0,37.5
+690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-14T04:20:52Z,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,JAX,PIT,mybookieag,totals,Under,-110.0,37.5
