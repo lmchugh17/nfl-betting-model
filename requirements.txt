@@ -2,7 +2,7 @@ nflreadpy
 pandas
 pyarrow
 numpy
-scikit-learn
+scikit-learn==1.9.0
 xgboost
 lightgbm
 shap
