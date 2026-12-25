@@ -86305,3 +86305,501 @@ b34897a0368d570291d44e176c0c2331,2026-12-20T17:41:05Z,2026-12-21T01:20:00Z,Minne
 b34897a0368d570291d44e176c0c2331,2026-12-20T17:41:05Z,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,MIN,DET,mybookieag,spreads,Minnesota Vikings,-110.0,-3.5
 b34897a0368d570291d44e176c0c2331,2026-12-20T17:41:05Z,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,MIN,DET,mybookieag,totals,Over,-110.0,46.0
 b34897a0368d570291d44e176c0c2331,2026-12-20T17:41:05Z,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,MIN,DET,mybookieag,totals,Under,-110.0,46.0
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-473.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,366.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-109.0,-8.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-110.0,8.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-104.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-115.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-110.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-110.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-550.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,410.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-120.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,100.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,100.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-120.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-110.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-110.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-105.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-105.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-560.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,400.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-112.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-109.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-114.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-12T06:29:36Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,367.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-109.0,-8.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-110.0,8.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-104.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-115.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-110.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-110.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-550.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,410.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-120.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,100.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,100.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-120.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-110.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-110.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-105.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-105.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-560.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,400.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-112.0,-9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-109.0,9.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-114.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-13T05:11:09Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-107.0,41.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-690.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,496.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-110.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-109.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-520.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,400.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-104.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-116.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-115.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-105.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-110.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-110.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-105.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-105.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-590.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,420.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-115.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-106.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-600.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-112.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-105.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-108.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T00:45:51Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-110.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-660.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,483.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-114.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-105.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-110.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-110.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-520.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,400.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-104.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-116.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-115.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-105.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-107.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-113.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-105.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-115.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-102.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-102.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-113.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-590.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,420.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-115.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-106.0,39.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-600.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-105.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-112.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-108.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-14T04:20:52Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-610.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-117.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-103.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-620.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-110.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-110.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-590.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,440.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-105.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-115.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-620.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,458.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-110.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-110.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-620.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,458.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-101.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-109.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-560.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,400.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-108.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-113.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-113.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-108.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-110.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-108.0,38.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,430.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-108.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-112.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-15T10:45:24Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-110.0,39.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-566.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,425.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,465.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-105.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-115.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-590.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,430.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,461.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-107.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-113.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-107.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-113.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,461.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,100.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-110.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-104.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-500.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,360.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-114.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-107.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-108.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-113.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-108.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-699.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,470.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-112.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-17T18:19:37Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-108.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-600.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,447.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,470.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-700.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,500.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,469.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,469.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,100.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-500.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,360.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-114.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-107.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-108.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-113.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-112.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-725.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,480.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-18T18:03:56Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-595.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,443.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-114.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,470.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,480.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,469.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-640.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,469.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,100.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-114.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-107.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-108.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-113.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-699.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,470.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-19T17:33:18Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-596.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,444.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-114.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-670.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,490.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-115.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,476.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,476.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,100.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-107.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-115.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-108.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-113.0,38.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-108.0,-11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-110.0,11.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-105.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-112.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-676.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-650.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,475.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-108.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T15:12:43Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-112.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-584.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,437.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-119.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-101.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-630.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,465.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-620.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-115.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-105.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-630.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,464.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-115.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-630.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,464.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,100.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-107.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-106.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-115.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-106.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-114.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-108.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-108.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,430.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,37.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,460.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-112.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-20T17:41:05Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,Kansas City Chiefs,-620.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,h2h,New England Patriots,456.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,spreads,New England Patriots,-109.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Over,-113.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,draftkings,totals,Under,-106.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,Kansas City Chiefs,-585.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,h2h,New England Patriots,445.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Over,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betus,totals,Under,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,Kansas City Chiefs,-770.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,h2h,New England Patriots,540.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Over,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,fanduel,totals,Under,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,Kansas City Chiefs,-585.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,h2h,New England Patriots,437.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Over,-109.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betonlineag,totals,Under,-111.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,Kansas City Chiefs,-585.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,h2h,New England Patriots,437.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,Kansas City Chiefs,-105.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,spreads,New England Patriots,-105.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Over,-106.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,lowvig,totals,Under,-108.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,Kansas City Chiefs,-625.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,h2h,New England Patriots,450.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,Kansas City Chiefs,-109.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,spreads,New England Patriots,-112.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Over,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betrivers,totals,Under,-110.0,37.0
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,Kansas City Chiefs,-700.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,h2h,New England Patriots,525.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,spreads,New England Patriots,-108.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Over,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,betmgm,totals,Under,-108.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,Kansas City Chiefs,-637.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,h2h,New England Patriots,472.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,Kansas City Chiefs,-110.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,spreads,New England Patriots,-110.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Over,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,mybookieag,totals,Under,-110.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,Kansas City Chiefs,-585.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,h2h,New England Patriots,435.0,
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,Kansas City Chiefs,-108.0,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,spreads,New England Patriots,-112.0,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Over,-112.0,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-21T21:38:41Z,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,KC,NE,bovada,totals,Under,-108.0,36.5
