@@ -92033,3 +92033,445 @@ fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T18:26:37Z,2026-12-27T21:25:00Z,Kansa
 fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T18:26:37Z,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,KC,SF,bovada,spreads,San Francisco 49ers,-115.0,-2.5
 fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T18:26:37Z,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,KC,SF,bovada,totals,Over,-108.0,47.5
 fc7cce3ae7c73cc7151357829e11b6d5,2026-12-27T18:26:37Z,2026-12-27T21:25:00Z,Kansas City Chiefs,San Francisco 49ers,KC,SF,bovada,totals,Under,-112.0,47.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,156.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-104.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-105.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,150.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-182.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-106.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-114.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-18T18:03:56Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-106.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,157.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-187.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-104.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-105.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,150.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-182.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-106.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-114.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-19T17:33:18Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-106.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,152.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-181.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-104.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-109.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-105.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,150.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-182.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-106.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-114.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-106.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,158.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-196.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T15:12:43Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,152.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-181.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-104.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-109.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,150.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-182.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-115.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-106.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-114.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-106.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,158.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-196.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-20T17:41:05Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,169.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-202.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-114.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-116.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-103.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,166.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-198.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-110.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-110.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-105.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-115.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-115.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-115.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-105.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,100.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-113.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-102.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-195.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-112.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-109.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-110.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-110.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-214.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,53.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,170.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,-112.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-108.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-110.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-108.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-21T21:38:41Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-112.0,54.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,171.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-204.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-114.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-116.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-104.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-220.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-115.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-105.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,170.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-200.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-115.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-105.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,174.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-200.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-115.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-113.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,174.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-200.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-104.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-106.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-104.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-195.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-109.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-112.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-108.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-113.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-214.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,-112.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-108.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-108.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-24T19:29:51Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-112.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-206.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-114.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-102.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-118.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-215.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-105.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-115.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-115.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-105.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,177.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-115.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-113.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,177.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,100.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-104.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-195.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-108.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-113.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-109.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-112.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-219.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,-108.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-108.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-115.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-25T19:16:55Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,176.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-212.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-114.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-102.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-118.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,176.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-105.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-115.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-115.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-105.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,177.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-115.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-105.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-113.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-107.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,177.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,100.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-104.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-195.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-112.0,4.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-109.0,-4.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-110.0,54.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-219.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-110.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,175.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-210.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,-110.0,4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,-108.0,-4.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-108.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,172.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-205.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-105.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-115.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-26T18:00:24Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,149.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-177.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-102.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-118.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-108.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-111.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,158.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-188.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-120.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,100.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-112.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-108.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,159.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,100.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-120.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,161.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-102.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-118.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-115.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-105.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,161.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,101.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-112.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-113.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-102.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-195.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-114.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-107.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-110.0,55.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,157.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-187.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-105.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-115.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,55.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,155.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-190.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,100.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,-120.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-108.0,56.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-110.0,56.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,158.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-183.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-103.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-117.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-108.0,56.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T16:02:28Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-112.0,56.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Dallas Cowboys,151.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,h2h,Jacksonville Jaguars,-180.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Dallas Cowboys,-102.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,spreads,Jacksonville Jaguars,-118.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Over,-114.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,draftkings,totals,Under,-105.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Dallas Cowboys,154.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,h2h,Jacksonville Jaguars,-184.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Dallas Cowboys,-120.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,spreads,Jacksonville Jaguars,100.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Over,-112.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,fanduel,totals,Under,-108.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Dallas Cowboys,159.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Dallas Cowboys,-105.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,spreads,Jacksonville Jaguars,-115.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Over,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betus,totals,Under,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,h2h,Jacksonville Jaguars,-183.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Dallas Cowboys,-102.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,spreads,Jacksonville Jaguars,-118.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Over,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betonlineag,totals,Under,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Dallas Cowboys,160.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,h2h,Jacksonville Jaguars,-183.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Dallas Cowboys,101.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,spreads,Jacksonville Jaguars,-112.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Over,-107.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,lowvig,totals,Under,-107.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Dallas Cowboys,155.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,h2h,Jacksonville Jaguars,-190.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Dallas Cowboys,-117.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,spreads,Jacksonville Jaguars,-105.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Over,-112.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betrivers,totals,Under,-109.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Dallas Cowboys,161.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,h2h,Jacksonville Jaguars,-190.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Dallas Cowboys,-105.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,spreads,Jacksonville Jaguars,-115.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Over,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,mybookieag,totals,Under,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Dallas Cowboys,150.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,h2h,Jacksonville Jaguars,-185.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Dallas Cowboys,-120.0,3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,spreads,Jacksonville Jaguars,100.0,-3.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Over,-110.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,betmgm,totals,Under,-108.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Dallas Cowboys,158.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,h2h,Jacksonville Jaguars,-183.0,
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Dallas Cowboys,-103.0,3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-117.0,-3.0
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-112.0,56.5
+b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-108.0,56.5
