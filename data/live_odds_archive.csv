@@ -92475,3 +92475,447 @@ b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dalla
 b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,spreads,Jacksonville Jaguars,-117.0,-3.0
 b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Over,-112.0,56.5
 b1c4ec04c3398a9efa25492000858384,2026-12-27T18:26:37Z,2026-12-28T01:20:00Z,Dallas Cowboys,Jacksonville Jaguars,DAL,JAX,bovada,totals,Under,-108.0,56.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-280.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,229.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-300.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,245.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-105.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-105.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-315.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-113.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-108.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-114.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-19T17:33:18Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-278.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,228.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-109.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-300.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,245.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-105.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-105.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-315.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-113.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-108.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-114.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T15:12:43Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-279.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,228.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-109.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-300.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,245.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-110.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-315.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-113.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-108.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-114.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-20T17:41:05Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-107.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-103.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-116.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-300.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,245.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-105.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-115.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-110.0,48.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-110.0,48.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-280.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,235.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-108.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-107.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-103.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-305.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-112.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-285.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-108.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,49.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-290.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,224.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-21T21:38:41Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-277.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,227.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-104.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-116.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-115.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-105.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-115.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-105.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-280.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-280.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-115.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,104.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-286.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-113.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-283.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-112.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-24T19:29:51Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-274.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-104.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-116.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-115.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-105.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-115.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-105.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-109.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-111.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-104.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-106.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-286.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-113.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,220.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,213.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-270.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,220.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-112.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-112.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-25T19:16:55Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-272.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,223.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-104.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-116.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-115.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-105.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-115.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-105.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-268.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,221.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-106.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-114.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-268.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,221.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-101.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-286.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-113.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,220.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,213.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-270.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,220.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-112.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-112.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-26T18:00:24Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-289.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,236.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-111.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-108.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-106.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-113.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-295.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-120.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,100.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-105.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-115.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-111.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-106.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-104.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-286.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-113.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-285.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-283.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,220.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-112.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T16:02:28Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-289.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,236.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-111.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-108.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-106.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-113.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-295.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,240.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-120.0,-5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,100.0,5.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-105.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-115.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,218.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-111.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,226.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-106.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-104.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-107.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-286.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-112.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-109.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-113.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-108.0,49.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,230.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-300.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,231.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-110.0,-6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-110.0,6.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-275.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,225.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-110.0,-6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-110.0,6.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-112.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-27T18:26:37Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-108.0,50.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,Detroit Lions,-325.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,h2h,New York Giants,263.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,Detroit Lions,-114.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,spreads,New York Giants,-106.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Over,-113.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,draftkings,totals,Under,-107.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,Detroit Lions,-335.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,h2h,New York Giants,270.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,Detroit Lions,-105.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,spreads,New York Giants,-115.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Over,-112.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,fanduel,totals,Under,-108.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,Detroit Lions,-325.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,h2h,New York Giants,265.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,Detroit Lions,-110.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,spreads,New York Giants,-110.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Over,-110.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betus,totals,Under,-110.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,Detroit Lions,-325.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,h2h,New York Giants,263.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,Detroit Lions,-110.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,spreads,New York Giants,-110.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Over,-112.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betonlineag,totals,Under,-108.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,Detroit Lions,-325.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,h2h,New York Giants,263.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,Detroit Lions,-105.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,spreads,New York Giants,-105.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Over,-109.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,lowvig,totals,Under,-105.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,Detroit Lions,-335.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,h2h,New York Giants,255.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,Detroit Lions,-104.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,spreads,New York Giants,-118.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Over,-108.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betrivers,totals,Under,-113.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,Detroit Lions,-350.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,h2h,New York Giants,280.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,Detroit Lions,-108.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,spreads,New York Giants,-110.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Over,-110.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,betmgm,totals,Under,-108.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,Detroit Lions,-325.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,h2h,New York Giants,264.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,Detroit Lions,-115.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,spreads,New York Giants,-105.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Over,-110.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,mybookieag,totals,Under,-110.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,Detroit Lions,-320.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,h2h,New York Giants,260.0,
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,Detroit Lions,-112.0,-7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,spreads,New York Giants,-108.0,7.0
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Over,-108.0,50.5
+ca92c191ebf7361ea56f9bbc09a5f51b,2026-12-28T23:19:15Z,2026-12-29T01:15:00Z,Detroit Lions,New York Giants,DET,NYG,bovada,totals,Under,-112.0,50.5
